@@ -17,6 +17,10 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [How-to guide: I want to view data on a map](http://blog.statisticsbeta.com/how-to-guide-i-want-to-view-data-on-a-map-2/)
 
+[Using R and SPARQL to plot greenhouse gases time series plot](https://github.com/GregorBoyd/sparql-queries/blob/master/using-R/Greenhouse%20Gases%20-%20basic%20query%20and%20ugly%20time%20series%20plot)
+
+[Gregor's useful SPARQL queries](https://github.com/GregorBoyd/sparql-queries/tree/master/Queries)
+
 # Applications and visualisations
 
 [Scottish Deprivation: a quick and dirty visualisation](https://medium.swirrl.com/scottish-deprivation-a-quick-and-dirty-visualisation-b353a941d89e) - see also the [visualisation itself](https://swirrl.github.io/simd_scatter/). Just View Source on that page to see the code
