@@ -21,6 +21,10 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [Scottish Deprivation: a quick and dirty visualisation](https://medium.swirrl.com/scottish-deprivation-a-quick-and-dirty-visualisation-b353a941d89e) - see also the [visualisation itself](https://swirrl.github.io/simd_scatter/). Just View Source on that page to see the code
 
+[DCLG apps showcase](http://news.opendatacommunities.org/apps-showcase/)
+
+[Hampshire Hub area profiles](http://profiles.hampshirehub.net/profiles)
+
 
 
 
