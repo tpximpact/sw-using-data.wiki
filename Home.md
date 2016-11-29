@@ -9,6 +9,8 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [Using R to Analyse Linked Data](https://medium.swirrl.com/using-r-to-analyse-linked-data-7225eefe2eb8)
 
+[Using R to Analyse Linked Data, pt 2](https://medium.swirrl.com/r-and-linked-data-comparing-linked-datasets-for-analysis-7ec247011e3c#.8cfr9yikv)
+
 [Publish a Linked Data powered chart on the web in under 10 steps](https://medium.swirrl.com/publish-a-linked-data-powered-google-chart-on-the-web-in-under-10-steps-b97d02951372)
 
 [How-to guide: I want to find data for a postcode](http://blog.statisticsbeta.com/how-to-guide-i-want-to-find-data-for-a-postcode/)
