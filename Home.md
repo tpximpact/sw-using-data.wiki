@@ -23,6 +23,10 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [Gregor's useful SPARQL queries](https://github.com/GregorBoyd/sparql-queries/tree/master/Queries)
 
+[Using R and SPARQL to make a correlation matrix](https://medium.swirrl.com/using-r-and-sparql-to-make-a-correlation-matrix-fa68ab8f5c44)
+
+['Future of White Papers' - linking to data sources from publications](https://medium.swirrl.com/the-future-of-white-papers-2fa6a8ab4945)
+
 # Applications and visualisations
 
 [Scottish Deprivation: a quick and dirty visualisation](https://medium.swirrl.com/scottish-deprivation-a-quick-and-dirty-visualisation-b353a941d89e) - see also the [visualisation itself](https://swirrl.github.io/simd_scatter/). Just View Source on that page to see the code
