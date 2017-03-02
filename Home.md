@@ -33,6 +33,7 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [The Correlotron - dynamically change the axes and bubble size in this interactive scatterplot using data from the NHS proof of concept](https://github.com/Swirrl/correlotron-nhs)
 
+[Using Tableau Public with a Web Data Connector to pull the results of SPARQL queries from 2 different triple stores into one 'story' visualisation](https://public.tableau.com/profile/jamie.whyte#!/vizhome/ONS-Linked-Data-Pilot/Story2) 
 
 
 
