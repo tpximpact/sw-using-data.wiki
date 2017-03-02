@@ -35,5 +35,5 @@ We'll start just by adding links to this page, or can create other pages as requ
 
 [Using Tableau Public with a Web Data Connector to pull the results of SPARQL queries from 2 different triple stores into one 'story' visualisation](https://public.tableau.com/profile/jamie.whyte#!/vizhome/ONS-Linked-Data-Pilot/Story2) 
 
-
+[RStudio / shiny app showing interactive and dynamically filtering map of hospitals in England from NHS Proof of Concept](https://propolis.shinyapps.io/hospital_mortality_vs_staff_recommend/)
 
